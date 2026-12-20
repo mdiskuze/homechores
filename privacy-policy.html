@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domácí úkoly - zásady ochrany soukromí</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}
+h1{font-size:1.6rem;line-height:1.25}
+h2{font-size:1.2rem;margin-top:2rem}
+a{color:#0b57d0}
+@media (prefers-color-scheme:dark){a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<h1>Domácí úkoly - zásady ochrany soukromí</h1>
+<p>Platí od 19. 12. 2026.</p>
+<h2>Co aplikace zpracovává</h2>
+<p>Jméno uživatele, jeho heslo (na serveru jen jako nevratný otisk), záznamy o domácích činnostech (činnost, den, čas, poznámka, kdo je zapsal a kdo je naposledy upravil) a nastavení účtu, které určí správce (viditelné skupiny, hodina večerní připomínky).</p>
+<h2>Kam data jdou</h2>
+<p>Jen na server, který si rodina sama provozuje doma a jehož adresu zadá správce. Autor aplikace žádná data nedostává, aplikace neobsahuje analytiku, reklamy ani knihovny třetích stran, které by data odesílaly. V telefonu se ukládá přihlášení, kopie posledních záznamů a záznamy čekající na odeslání. Pokud to člověk při přihlášení zvolí, uloží se i heslo, a to jen šifrovaně klíčem, který zůstává v zabezpečeném úložišti telefonu. Nic z toho se nezálohuje do cloudu. Aby aplikace našla server doma, vyšle po místní síti krátký dotaz a server odpoví svou adresou. Dotaz neopouští domácí síť a nenese žádné osobní údaje.</p>
+<h2>Přenos a zabezpečení</h2>
+<p>Komunikace se serverem v domácí síti je nešifrovaná (HTTP), takže ji v téže síti může číst někdo, kdo v ní je. Přihlášení se dá chránit zámkem aplikace (otisk prstu nebo zámek telefonu).</p>
+<h2>Uchování a smazání</h2>
+<p>Data jsou na serveru, dokud je správce nesmaže. Smazání účtu nebo záznamů provádí správce v aplikaci nebo na serveru. Odinstalováním aplikace se smažou data v telefonu.</p>
+<h2>Děti</h2>
+<p>Aplikaci používají i děti, účet jim zakládá a spravuje rodič, který je správcem. Aplikace od dětí nesbírá žádné údaje mimo ty, které vidí správce.</p>
+<h2>Kontakt</h2>
+<p>E-mail autora: mdiskuze@gmail.com. Tento text je zveřejněn na https://mdiskuze.github.io/homechores/privacy-policy.html a dotazy nebo hlášení chyb se posílají také přes Issues na https://github.com/mdiskuze/homechores/issues.</p>
+</body>
+</html>
